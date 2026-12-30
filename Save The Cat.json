@@ -2992,14 +2992,13 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 1,
-          "height": 3000,
+          "height": 2336,
           "layer": "",
           "name": "Background",
           "persistentUuid": "24230e5a-15a5-4ba2-850a-2a0d6204f753",
-          "width": 640,
-          "x": 0,
-          "y": -1792,
+          "width": 2272,
+          "x": -288,
+          "y": -1856,
           "zOrder": 0,
           "numberProperties": [],
           "stringProperties": [],
@@ -3144,7 +3143,7 @@
           "name": "LevelsButton",
           "persistentUuid": "0040086e-690c-4226-8d1d-8baadaa03c78",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1537,
           "zOrder": 5,
           "numberProperties": [
@@ -3171,7 +3170,7 @@
           "name": "LevelsButton",
           "persistentUuid": "0ab9f3c6-1766-47f8-85ed-aa3f68b9f0b4",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1536,
           "zOrder": 5,
           "numberProperties": [],
@@ -3193,7 +3192,7 @@
           "name": "LevelsButton",
           "persistentUuid": "6f6c5e89-ea66-41cd-a872-16b486464b0f",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1758,
           "zOrder": 5,
           "numberProperties": [
@@ -3220,7 +3219,7 @@
           "name": "LevelsButton",
           "persistentUuid": "fa04f27f-07ec-41b0-b1e7-f4436fa2e107",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1758,
           "zOrder": 5,
           "numberProperties": [
@@ -3247,7 +3246,7 @@
           "name": "LevelsButton",
           "persistentUuid": "c106cc17-ab75-48fe-a36a-f3d5f5ae8978",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -1759,
           "zOrder": 5,
           "numberProperties": [
@@ -3274,7 +3273,7 @@
           "name": "LevelsButton",
           "persistentUuid": "ffb1a251-3c0c-4756-8298-e9aae544a9fb",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -1645,
           "zOrder": 5,
           "numberProperties": [
@@ -3301,7 +3300,7 @@
           "name": "LevelsButton",
           "persistentUuid": "09bb93d1-d012-43d9-a040-91d7c9cd5e06",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -1647,
           "zOrder": 5,
           "numberProperties": [
@@ -3328,7 +3327,7 @@
           "name": "LevelsButton",
           "persistentUuid": "6762a207-7232-4afe-b748-1ce83baca746",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1647,
           "zOrder": 5,
           "numberProperties": [
@@ -3355,7 +3354,7 @@
           "name": "LevelsButton",
           "persistentUuid": "99e874f0-0cca-4598-a535-9d0eccb4a4e5",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1646,
           "zOrder": 5,
           "numberProperties": [
@@ -3379,12 +3378,11 @@
           "height": 0,
           "keepRatio": true,
           "layer": "UI",
-          "locked": true,
           "name": "CoinsIcon",
           "persistentUuid": "7a44d757-8d61-44c0-ae16-0966ccee2ffd",
           "width": 0,
-          "x": 573,
-          "y": 23,
+          "x": 588,
+          "y": 38,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -3396,12 +3394,11 @@
           "height": 0,
           "keepRatio": true,
           "layer": "UI",
-          "locked": true,
           "name": "CoinsText",
           "persistentUuid": "3091b43a-0176-43e5-b2e3-4bbdf3d5dd36",
           "width": 0,
-          "x": 592,
-          "y": 13,
+          "x": 607,
+          "y": 28,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -3446,27 +3443,11 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "BackButton",
-          "persistentUuid": "3375b75d-a4be-4a2d-88c5-e2ec392dccab",
-          "width": 0,
-          "x": 52,
-          "y": 662,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
           "name": "SkinButton",
           "persistentUuid": "c01ac6eb-1076-47bc-bb9b-8d3faf3eec60",
           "width": 0,
-          "x": 422,
-          "y": 588,
+          "x": 1069,
+          "y": 228,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3486,8 +3467,8 @@
           "name": "SkinButton",
           "persistentUuid": "30cdadb6-287a-4514-88ec-97ea2af8d10b",
           "width": 0,
-          "x": 150,
-          "y": 457,
+          "x": 797,
+          "y": 97,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3507,8 +3488,8 @@
           "name": "SkinButton",
           "persistentUuid": "dc30831c-ca50-45c3-9a1a-c9e44d761e83",
           "width": 0,
-          "x": 286,
-          "y": 457,
+          "x": 933,
+          "y": 97,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
@@ -3523,8 +3504,8 @@
           "name": "SkinButton",
           "persistentUuid": "5a6c1360-4469-46f8-8dbe-f4df30cb9aff",
           "width": 0,
-          "x": 422,
-          "y": 457,
+          "x": 1069,
+          "y": 97,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3544,8 +3525,8 @@
           "name": "SkinButton",
           "persistentUuid": "eaa35a9f-4168-4a8a-bb69-e9481dfd1944",
           "width": 0,
-          "x": 214,
-          "y": 809,
+          "x": 1526,
+          "y": 97,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3565,8 +3546,8 @@
           "name": "SkinButton",
           "persistentUuid": "19851ee9-d1e9-43b6-a3af-9223dc0b2bc9",
           "width": 0,
-          "x": 358,
-          "y": 809,
+          "x": 1670,
+          "y": 97,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3586,8 +3567,8 @@
           "name": "SkinButton",
           "persistentUuid": "99e74d2b-61f0-4ead-8da0-dd23990e7845",
           "width": 0,
-          "x": 150,
-          "y": 588,
+          "x": 797,
+          "y": 228,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3607,8 +3588,8 @@
           "name": "SkinButton",
           "persistentUuid": "94c95873-68a0-4f56-ae49-27f930e2e221",
           "width": 0,
-          "x": 286,
-          "y": 588,
+          "x": 933,
+          "y": 228,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3628,8 +3609,8 @@
           "name": "SkinButton",
           "persistentUuid": "15bf877a-eb19-41b7-90bf-ffb6e118d35d",
           "width": 0,
-          "x": 214,
-          "y": 940,
+          "x": 1526,
+          "y": 228,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -3649,8 +3630,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "869f3e86-ca01-4d12-9d9a-a4efca29f50b",
           "width": 0,
-          "x": 457,
-          "y": 498,
+          "x": 1104,
+          "y": 138,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3670,8 +3651,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "dc03cd4c-67f9-41e8-808b-a0e793ad08e4",
           "width": 0,
-          "x": 185,
-          "y": 629,
+          "x": 832,
+          "y": 269,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3691,8 +3672,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "9f99248f-2b31-46a5-b4e3-6a81d3bc6cf1",
           "width": 0,
-          "x": 321,
-          "y": 498,
+          "x": 968,
+          "y": 138,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3712,8 +3693,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "a61eab1b-9759-407b-9cf8-9fc7dae43cfd",
           "width": 0,
-          "x": 185,
-          "y": 498,
+          "x": 832,
+          "y": 138,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3733,8 +3714,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "d18a4115-b7d9-4889-8201-ced257fdeb10",
           "width": 0,
-          "x": 457,
-          "y": 629,
+          "x": 1104,
+          "y": 269,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3754,8 +3735,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "b0475879-66ea-4577-befd-115550899048",
           "width": 0,
-          "x": 393,
-          "y": 850,
+          "x": 1705,
+          "y": 138,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3775,8 +3756,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "469b5291-f039-4e79-bb1f-f9cae8db169d",
           "width": 0,
-          "x": 249,
-          "y": 850,
+          "x": 1561,
+          "y": 138,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3796,8 +3777,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "4420967c-b434-4686-9ff0-5426b11f9cb5",
           "width": 0,
-          "x": 321,
-          "y": 629,
+          "x": 968,
+          "y": 269,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3817,8 +3798,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "fc24e9d2-db8e-4b05-89ac-0b88446b2980",
           "width": 0,
-          "x": 249,
-          "y": 981,
+          "x": 1561,
+          "y": 269,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -3838,7 +3819,7 @@
           "name": "LevelsButton",
           "persistentUuid": "1d4ffae7-068b-48af-8fe3-38b7f46bd47e",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -1758,
           "zOrder": 5,
           "numberProperties": [
@@ -3865,7 +3846,7 @@
           "name": "BackBtn10Levels",
           "persistentUuid": "cae22a22-c138-4f66-b941-e89c95386022",
           "width": 0,
-          "x": 52,
+          "x": 42,
           "y": -410,
           "zOrder": 9,
           "numberProperties": [],
@@ -3913,7 +3894,7 @@
           "name": "LevelsButton",
           "persistentUuid": "aa727e40-9c11-4aae-bc4b-6bbe1b56f4b3",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -329,
           "zOrder": 5,
           "numberProperties": [
@@ -3940,7 +3921,7 @@
           "name": "LevelsButton",
           "persistentUuid": "9fb90f48-f813-4d78-be23-985a9f84f258",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -329,
           "zOrder": 5,
           "numberProperties": [
@@ -3967,7 +3948,7 @@
           "name": "LevelsButton",
           "persistentUuid": "78002942-b32b-48d3-87dd-b686e247eef3",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -330,
           "zOrder": 5,
           "numberProperties": [
@@ -3994,7 +3975,7 @@
           "name": "LevelsButton",
           "persistentUuid": "6c3d2ff8-01b4-4099-b285-4ad87a504480",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -329,
           "zOrder": 5,
           "numberProperties": [],
@@ -4016,7 +3997,7 @@
           "name": "LevelsButton",
           "persistentUuid": "1b58a2e3-63c0-4018-9496-8929e7f6baf9",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -218,
           "zOrder": 5,
           "numberProperties": [
@@ -4043,7 +4024,7 @@
           "name": "LevelsButton",
           "persistentUuid": "28a6134e-10d7-4c84-b2be-eb1d3b195af0",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -218,
           "zOrder": 5,
           "numberProperties": [
@@ -4070,7 +4051,7 @@
           "name": "LevelsButton",
           "persistentUuid": "41b3a883-14af-4322-8686-6743cf890965",
           "width": 0,
-          "x": 354,
+          "x": 344,
           "y": -217,
           "zOrder": 5,
           "numberProperties": [
@@ -4097,7 +4078,7 @@
           "name": "LevelsButton",
           "persistentUuid": "db33a719-4114-4e3b-b993-687cf7b4f89d",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -216,
           "zOrder": 5,
           "numberProperties": [
@@ -4124,7 +4105,7 @@
           "name": "LevelsButton",
           "persistentUuid": "1233046b-499a-4272-90b6-be02853fc4e5",
           "width": 0,
-          "x": 354,
+          "x": 344,
           "y": -107,
           "zOrder": 5,
           "numberProperties": [
@@ -4151,7 +4132,7 @@
           "name": "LevelsButton",
           "persistentUuid": "3fd6d304-cf3e-4076-aa00-035866d10508",
           "width": 0,
-          "x": 231,
+          "x": 221,
           "y": -108,
           "zOrder": 5,
           "numberProperties": [
@@ -4210,7 +4191,7 @@
           "name": "LevelsButton",
           "persistentUuid": "a50a1de9-e21c-4de9-a23e-98995aa05187",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -705,
           "zOrder": 5,
           "numberProperties": [
@@ -4237,7 +4218,7 @@
           "name": "LevelsButton",
           "persistentUuid": "76cb3178-f882-480a-8be0-3d67f3ecfbf5",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -705,
           "zOrder": 5,
           "numberProperties": [
@@ -4264,7 +4245,7 @@
           "name": "LevelsButton",
           "persistentUuid": "956d2a17-0958-42da-ae84-d56d6d32a4df",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -705,
           "zOrder": 5,
           "numberProperties": [
@@ -4291,7 +4272,7 @@
           "name": "LevelsButton",
           "persistentUuid": "b9336463-d887-42ba-affc-5a5384b59e0f",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -706,
           "zOrder": 5,
           "numberProperties": [
@@ -4318,7 +4299,7 @@
           "name": "LevelsButton",
           "persistentUuid": "850159b4-0092-445c-8ffa-a218105b7dcf",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -593,
           "zOrder": 5,
           "numberProperties": [
@@ -4345,7 +4326,7 @@
           "name": "LevelsButton",
           "persistentUuid": "a4d455b9-9e2d-4b91-8769-4ef7212c1e65",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -592,
           "zOrder": 5,
           "numberProperties": [
@@ -4372,7 +4353,7 @@
           "name": "LevelsButton",
           "persistentUuid": "8b811584-d5ee-4a3b-be7c-c7f9636e660a",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -594,
           "zOrder": 5,
           "numberProperties": [
@@ -4399,7 +4380,7 @@
           "name": "LevelsButton",
           "persistentUuid": "84784dbc-2cbb-4446-9e11-80065fc92587",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -594,
           "zOrder": 5,
           "numberProperties": [
@@ -4426,7 +4407,7 @@
           "name": "LevelsButton",
           "persistentUuid": "a5e945d1-a383-4d68-b936-b4764bea9516",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -484,
           "zOrder": 5,
           "numberProperties": [
@@ -4453,7 +4434,7 @@
           "name": "LevelsButton",
           "persistentUuid": "de6189f6-a550-481e-83f6-fdd6e3e3b43f",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -483,
           "zOrder": 5,
           "numberProperties": [],
@@ -4491,7 +4472,7 @@
           "name": "BackBtn30Levels",
           "persistentUuid": "fc199330-a063-4a28-a978-103ac406da2c",
           "width": 0,
-          "x": 52,
+          "x": 42,
           "y": -1112,
           "zOrder": 14,
           "numberProperties": [],
@@ -4507,7 +4488,7 @@
           "name": "LevelsButton",
           "persistentUuid": "bef3b61d-d571-4863-9e7c-bebd2c4fccc8",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -1052,
           "zOrder": 5,
           "numberProperties": [
@@ -4534,7 +4515,7 @@
           "name": "LevelsButton",
           "persistentUuid": "427cd70d-d6b8-4c8b-9669-e5770ae71848",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1052,
           "zOrder": 5,
           "numberProperties": [
@@ -4561,7 +4542,7 @@
           "name": "LevelsButton",
           "persistentUuid": "ac8af5b8-7712-45ba-8cf4-c229e414873c",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1052,
           "zOrder": 5,
           "numberProperties": [
@@ -4588,7 +4569,7 @@
           "name": "LevelsButton",
           "persistentUuid": "f7a63825-e674-4a07-874e-60cf9831aaae",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -1053,
           "zOrder": 5,
           "numberProperties": [
@@ -4615,7 +4596,7 @@
           "name": "LevelsButton",
           "persistentUuid": "e21b17ef-74b4-4939-b0de-a616fc5f62bd",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -939,
           "zOrder": 5,
           "numberProperties": [
@@ -4642,7 +4623,7 @@
           "name": "LevelsButton",
           "persistentUuid": "d68ae557-b0a5-4e46-9bfa-975a84bc60df",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -940,
           "zOrder": 5,
           "numberProperties": [
@@ -4669,7 +4650,7 @@
           "name": "LevelsButton",
           "persistentUuid": "815f83c2-d7eb-48ff-9066-33999c895ba0",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -941,
           "zOrder": 5,
           "numberProperties": [
@@ -4696,7 +4677,7 @@
           "name": "LevelsButton",
           "persistentUuid": "ad0d7285-e78c-4e8d-8520-044a330bb725",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -941,
           "zOrder": 5,
           "numberProperties": [
@@ -4723,7 +4704,7 @@
           "name": "LevelsButton",
           "persistentUuid": "be4de941-7f8d-4850-9be9-1627bb760120",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -831,
           "zOrder": 5,
           "numberProperties": [
@@ -4750,7 +4731,7 @@
           "name": "LevelsButton",
           "persistentUuid": "c8bf9e61-d913-4326-95cf-9dba3b4ed643",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -830,
           "zOrder": 5,
           "numberProperties": [],
@@ -4788,7 +4769,7 @@
           "name": "LevelsButton",
           "persistentUuid": "f1ac215c-3040-4518-b827-67bfbdbcac61",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -1403,
           "zOrder": 5,
           "numberProperties": [
@@ -4815,7 +4796,7 @@
           "name": "LevelsButton",
           "persistentUuid": "43840728-ef36-4c34-9d14-972ada0ff2cd",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1403,
           "zOrder": 5,
           "numberProperties": [
@@ -4842,7 +4823,7 @@
           "name": "LevelsButton",
           "persistentUuid": "2961bb31-e2bb-4c54-ab68-6d711f2cfc33",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1403,
           "zOrder": 5,
           "numberProperties": [
@@ -4869,7 +4850,7 @@
           "name": "LevelsButton",
           "persistentUuid": "37de3c43-5f82-4f55-b132-360ffbf008c4",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -1404,
           "zOrder": 5,
           "numberProperties": [
@@ -4896,7 +4877,7 @@
           "name": "LevelsButton",
           "persistentUuid": "ad96b623-6939-47e4-82b3-36f0d9d87513",
           "width": 0,
-          "x": 476,
+          "x": 466,
           "y": -1290,
           "zOrder": 5,
           "numberProperties": [
@@ -4923,7 +4904,7 @@
           "name": "LevelsButton",
           "persistentUuid": "42489f26-14d3-478e-bf38-6599a71e8d5f",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1291,
           "zOrder": 5,
           "numberProperties": [
@@ -4950,7 +4931,7 @@
           "name": "LevelsButton",
           "persistentUuid": "b536932e-b02d-43d2-9dd3-13b8005d6a59",
           "width": 0,
-          "x": 355,
+          "x": 345,
           "y": -1181,
           "zOrder": 5,
           "numberProperties": [],
@@ -4972,7 +4953,7 @@
           "name": "LevelsButton",
           "persistentUuid": "7d473af3-d5f7-4910-a2fa-98f393507dfc",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1182,
           "zOrder": 5,
           "numberProperties": [
@@ -4999,7 +4980,7 @@
           "name": "LevelsButton",
           "persistentUuid": "f118c47c-c471-4fbb-8b2d-8b27a0da3bf2",
           "width": 0,
-          "x": 232,
+          "x": 222,
           "y": -1292,
           "zOrder": 5,
           "numberProperties": [
@@ -5026,7 +5007,7 @@
           "name": "LevelsButton",
           "persistentUuid": "c294f753-e81a-4e06-9bc1-7093787bcbea",
           "width": 0,
-          "x": 107,
+          "x": 97,
           "y": -1292,
           "zOrder": 5,
           "numberProperties": [
@@ -5053,8 +5034,8 @@
           "name": "HomeBtn",
           "persistentUuid": "e513dd00-c29f-4b48-95ab-76725fa623f0",
           "width": 0,
-          "x": 52,
-          "y": -1735,
+          "x": 32,
+          "y": -1745,
           "zOrder": 16,
           "numberProperties": [],
           "stringProperties": [],
@@ -5069,8 +5050,8 @@
           "name": "SkinButton",
           "persistentUuid": "2f47aac2-44e0-4a9a-b6b4-d638a227fa16",
           "width": 0,
-          "x": 358,
-          "y": 940,
+          "x": 1670,
+          "y": 228,
           "zOrder": 5,
           "numberProperties": [
             {
@@ -5090,8 +5071,8 @@
           "name": "CatSkinEyelids",
           "persistentUuid": "52d6f685-a85a-4244-a81f-757fd2096378",
           "width": 0,
-          "x": 393,
-          "y": 981,
+          "x": 1705,
+          "y": 269,
           "zOrder": 7,
           "numberProperties": [
             {
@@ -5111,8 +5092,8 @@
           "name": "SkinNext1",
           "persistentUuid": "a5c2b1fc-3bfc-458b-8793-1a55fa2eff8c",
           "width": 0,
-          "x": 585,
-          "y": 662,
+          "x": 1232,
+          "y": 302,
           "zOrder": 8,
           "numberProperties": [
             {
@@ -5132,8 +5113,8 @@
           "name": "SkinPrevious1",
           "persistentUuid": "e8601334-c45c-43fd-a19c-78646c2720a9",
           "width": 0,
-          "x": 52,
-          "y": 1015,
+          "x": 1364,
+          "y": 303,
           "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
@@ -5148,8 +5129,8 @@
           "name": "ClassicSkinPage",
           "persistentUuid": "1d617a0a-9575-46cb-8eb8-f7086df19756",
           "width": 0,
-          "x": 220,
-          "y": 407,
+          "x": 867,
+          "y": 32,
           "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
@@ -5163,8 +5144,8 @@
           "name": "PremiumSkinPage",
           "persistentUuid": "3489a49b-d9cb-4925-9c58-550b7334814e",
           "width": 204,
-          "x": 213,
-          "y": 761,
+          "x": 1525,
+          "y": 34,
           "zOrder": 17,
           "numberProperties": [],
           "stringProperties": [],
@@ -5178,9 +5159,72 @@
           "name": "SkinNext2",
           "persistentUuid": "52a86fbe-d0a7-41ef-8663-a9efaf26dff3",
           "width": 32,
-          "x": 587,
-          "y": 1015,
+          "x": 1899,
+          "y": 303,
           "zOrder": 18,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 32,
+          "layer": "",
+          "name": "BackButtonSkin",
+          "persistentUuid": "b593030e-8fda-4f53-946f-5584f5780d1c",
+          "width": 32,
+          "x": 699,
+          "y": 303,
+          "zOrder": 19,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HomeBtn",
+          "persistentUuid": "02295759-15bd-488d-8240-197b3d63bfe5",
+          "width": 0,
+          "x": 32,
+          "y": -1390,
+          "zOrder": 16,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HomeBtn",
+          "persistentUuid": "9d50ccd6-b3a5-4d1c-be30-a7f57d29ddad",
+          "width": 0,
+          "x": 32,
+          "y": -1038,
+          "zOrder": 16,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "HomeBtn",
+          "persistentUuid": "1c51a41f-7dc1-497c-aa48-b885253fa513",
+          "width": 0,
+          "x": 32,
+          "y": -688,
+          "zOrder": 16,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -8534,6 +8578,7 @@
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
           "name": "CoinsIcon",
+          "persistentUuid": "689b1db8-550d-4f61-b611-89007a78b243",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -8610,6 +8655,7 @@
         {
           "assetStoreId": "",
           "name": "CoinsText",
+          "persistentUuid": "a871585b-a2c6-4b28-a3b6-9ba89df07fca",
           "type": "BitmapText::BitmapTextObject",
           "variables": [],
           "effects": [
@@ -14256,6 +14302,7 @@
           "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "HomeBtn",
+          "persistentUuid": "33dc5067-edb9-48ba-be7f-e9630e3c39b3",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -14751,7 +14798,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Premium Cats   1 / 2",
+          "string": "Premium Cats   2 / 2",
           "font": "",
           "textAlignment": "left",
           "characterSize": 23,
@@ -14774,7 +14821,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Premium Cats   1 / 2",
+            "text": "Premium Cats   2 / 2",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -14905,6 +14952,127 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "BackButtonSkin",
+          "persistentUuid": "2bb65adf-c1aa-4d05-b50c-4da8e323754b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Pressed",
+              "persistentUuid": "716f4ecf-cd39-4c15-8b80-5135ccad0369",
+              "type": "boolean",
+              "value": false
+            }
+          ],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "BackButtonIdle.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 16,
+                        "y": 16
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 32,
+                            "y": 0
+                          },
+                          {
+                            "x": 32,
+                            "y": 32
+                          },
+                          {
+                            "x": 0,
+                            "y": 32
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Hover",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "BackButtonHover2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 16,
+                        "y": 16
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 32,
+                            "y": 0
+                          },
+                          {
+                            "x": 32,
+                            "y": 32
+                          },
+                          {
+                            "x": 0,
+                            "y": 32
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -14968,6 +15136,9 @@
               },
               {
                 "objectName": "BackButton"
+              },
+              {
+                "objectName": "BackButtonSkin"
               },
               {
                 "objectName": "BackBtn10Levels"
@@ -18578,12 +18749,12 @@
                                 },
                                 {
                                   "type": {
-                                    "value": "SetCameraCenterY"
+                                    "value": "SetCameraCenterX"
                                   },
                                   "parameters": [
                                     "",
                                     "=",
-                                    "540",
+                                    "960",
                                     "",
                                     ""
                                   ]
@@ -18644,7 +18815,6 @@
                       "colorG": 176,
                       "colorR": 74,
                       "creationTime": 0,
-                      "folded": true,
                       "name": "GoToSkinsNext1",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -19051,12 +19221,12 @@
                                 },
                                 {
                                   "type": {
-                                    "value": "SetCameraCenterY"
+                                    "value": "SetCameraCenterX"
                                   },
                                   "parameters": [
                                     "",
                                     "=",
-                                    "900",
+                                    "1630",
                                     "",
                                     ""
                                   ]
@@ -19491,12 +19661,12 @@
                                 },
                                 {
                                   "type": {
-                                    "value": "SetCameraCenterY"
+                                    "value": "SetCameraCenterX"
                                   },
                                   "parameters": [
                                     "",
                                     "=",
-                                    "540",
+                                    "960",
                                     "",
                                     ""
                                   ]
@@ -19966,6 +20136,449 @@
                       "colorG": 176,
                       "colorR": 74,
                       "creationTime": 0,
+                      "folded": true,
+                      "name": "BackMenuSkin",
+                      "source": "",
+                      "type": "BuiltinCommonInstructions::Group",
+                      "events": [
+                        {
+                          "colorB": 228,
+                          "colorG": 176,
+                          "colorR": 74,
+                          "creationTime": 0,
+                          "name": "Hover",
+                          "source": "",
+                          "type": "BuiltinCommonInstructions::Group",
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BooleanVariable"
+                                  },
+                                  "parameters": [
+                                    "GoingToLevel",
+                                    "=",
+                                    ""
+                                  ]
+                                }
+                              ],
+                              "actions": [],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "inverted": true,
+                                        "value": "CollisionPoint"
+                                      },
+                                      "parameters": [
+                                        "BackButtonSkin",
+                                        "CursorX()",
+                                        "CursorY()"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "inverted": true,
+                                        "value": "AnimatableCapability::AnimatableBehavior::Name"
+                                      },
+                                      "parameters": [
+                                        "BackButtonSkin",
+                                        "Animation",
+                                        "=",
+                                        "\"Idle\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                      },
+                                      "parameters": [
+                                        "BackButtonSkin",
+                                        "Animation",
+                                        "=",
+                                        "\"Idle\""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "CollisionPoint"
+                                      },
+                                      "parameters": [
+                                        "BackButtonSkin",
+                                        "CursorX()",
+                                        "CursorY()"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "inverted": true,
+                                        "value": "AnimatableCapability::AnimatableBehavior::Name"
+                                      },
+                                      "parameters": [
+                                        "BackButtonSkin",
+                                        "Animation",
+                                        "=",
+                                        "\"Hover\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                      },
+                                      "parameters": [
+                                        "BackButtonSkin",
+                                        "Animation",
+                                        "=",
+                                        "\"Hover\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PlaySound"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "ButtonsHoverSFX",
+                                        "",
+                                        "50",
+                                        "1"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": []
+                        },
+                        {
+                          "colorB": 228,
+                          "colorG": 176,
+                          "colorR": 74,
+                          "creationTime": 0,
+                          "name": "Pressed",
+                          "source": "",
+                          "type": "BuiltinCommonInstructions::Group",
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 109,
+                                "g": 230,
+                                "r": 255,
+                                "textB": 0,
+                                "textG": 0,
+                                "textR": 0
+                              },
+                              "comment": "same events from \"Play\" group event, but here when the Default tween has finished,\nwe set the camera Y position to 180 (default), so player can see the main menu again"
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "MouseButtonFromTextPressed"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "\"Left\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::Once"
+                                  },
+                                  "parameters": []
+                                },
+                                {
+                                  "type": {
+                                    "value": "BooleanVariable"
+                                  },
+                                  "parameters": [
+                                    "CantUseLeftMouseButton",
+                                    "=",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SceneInstancesCount"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "TransitionIn",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SceneInstancesCount"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "TransitionToLevel",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SceneInstancesCount"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "TransitionToLevelsSelection",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "CollisionPoint"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "CursorX()",
+                                    "CursorY()"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BooleanObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Pressed",
+                                    "=",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BooleanVariable"
+                                  },
+                                  "parameters": [
+                                    "GoingToLevel",
+                                    "=",
+                                    ""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Tween",
+                                    "\"In\"",
+                                    "0.6",
+                                    "\"easeOutBack\"",
+                                    "0.06",
+                                    "",
+                                    "yes"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetBooleanVariable"
+                                  },
+                                  "parameters": [
+                                    "CantUseLeftMouseButton",
+                                    "True",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetBooleanObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Pressed",
+                                    "True",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PlaySound"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "ButtonsPressSFX",
+                                    "",
+                                    "70",
+                                    "1.2"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "Tween::HasFinished"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Tween",
+                                    "\"In\""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Tween",
+                                    "\"Default\"",
+                                    "1",
+                                    "\"easeOutBack\"",
+                                    "0.06",
+                                    "",
+                                    "yes"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "Tween::RemoveTween"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Tween",
+                                    "\"In\""
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "aiGeneratedEventId": "01MB40MZ0271M15ZSG75M8CWCC",
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "Tween::HasFinished"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Tween",
+                                    "\"Default\""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Create"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "TransitionToLevelsSelection",
+                                    "0",
+                                    "0",
+                                    "\"UI\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "ChangePlan"
+                                  },
+                                  "parameters": [
+                                    "TransitionToLevelsSelection",
+                                    "=",
+                                    "50"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "FlashTransitionPainter::FlashTransitionPainter::PaintEffect"
+                                  },
+                                  "parameters": [
+                                    "TransitionToLevelsSelection",
+                                    "FlashTransitionPainter",
+                                    "\"255;255;255\"",
+                                    "0.3",
+                                    "\"Flash\"",
+                                    "\"Both\"",
+                                    "0",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "Tween::RemoveTween"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Tween",
+                                    "\"Default\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "Wait"
+                                  },
+                                  "parameters": [
+                                    "0.15"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetCameraCenterX"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "=",
+                                    "320",
+                                    "",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetBooleanObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "BackButtonSkin",
+                                    "Pressed",
+                                    "False",
+                                    ""
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": []
+                        }
+                      ],
+                      "parameters": []
+                    },
+                    {
+                      "colorB": 228,
+                      "colorG": 176,
+                      "colorR": 74,
+                      "creationTime": 0,
+                      "folded": true,
                       "name": "NextLvl20",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -23508,7 +24121,6 @@
                       "colorG": 176,
                       "colorR": 74,
                       "creationTime": 0,
-                      "folded": true,
                       "name": "HomeBtn",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -23641,7 +24253,6 @@
                           "colorG": 176,
                           "colorR": 74,
                           "creationTime": 0,
-                          "folded": true,
                           "name": "Pressed",
                           "source": "",
                           "type": "BuiltinCommonInstructions::Group",
@@ -25737,6 +26348,7 @@
                               ]
                             },
                             {
+                              "aiGeneratedEventId": "01MB40MZ0271M15ZSG75M8CWCC",
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
                                 {
@@ -25808,12 +26420,12 @@
                                 },
                                 {
                                   "type": {
-                                    "value": "SetCameraCenterY"
+                                    "value": "SetCameraCenterX"
                                   },
                                   "parameters": [
                                     "",
                                     "=",
-                                    "540",
+                                    "960",
                                     "",
                                     ""
                                   ]
@@ -51302,7 +51914,7 @@
                           "actions": [],
                           "events": [
                             {
-                              "aiGeneratedEventId": "01MAG1S0Z5WVACX98DEQVRY661",
+                              "aiGeneratedEventId": "01MB40MZ0271M15ZSG75M8CWCC",
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
                                 {
@@ -51390,24 +52002,24 @@
                                   "subInstructions": [
                                     {
                                       "type": {
-                                        "value": "CameraCenterY"
+                                        "value": "CameraCenterX"
                                       },
                                       "parameters": [
                                         "",
                                         "=",
-                                        "540",
+                                        "960",
                                         "",
                                         ""
                                       ]
                                     },
                                     {
                                       "type": {
-                                        "value": "CameraCenterY"
+                                        "value": "CameraCenterX"
                                       },
                                       "parameters": [
                                         "",
                                         "=",
-                                        "900",
+                                        "1630",
                                         "",
                                         ""
                                       ]
@@ -53887,6 +54499,247 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "aiGeneratedEventId": "01MB40NB287ZX0NVVC4CGDKC36",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Skin page navigation",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "SkinNext2"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SystemInfo::HasTouchScreen"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HasAnyTouchOrMouseStarted"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "TransitionToSkinsSelection",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "TransitionToLevelsSelection",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CameraCenterX"
+                      },
+                      "parameters": [
+                        "",
+                        "=",
+                        "960",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "CollisionPoint"
+                      },
+                      "parameters": [
+                        "SkinNext1",
+                        "TouchX(SavedTouchID)",
+                        "TouchY(SavedTouchID)"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "ButtonsPressSFX",
+                        "",
+                        "70",
+                        "1.2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetCameraCenterX"
+                      },
+                      "parameters": [
+                        "",
+                        "=",
+                        "1630",
+                        "",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CameraCenterX"
+                      },
+                      "parameters": [
+                        "",
+                        "=",
+                        "1630",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "CollisionPoint"
+                      },
+                      "parameters": [
+                        "SkinPrevious1",
+                        "TouchX(SavedTouchID)",
+                        "TouchY(SavedTouchID)"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "ButtonsPressSFX",
+                        "",
+                        "70",
+                        "1.2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetCameraCenterX"
+                      },
+                      "parameters": [
+                        "",
+                        "=",
+                        "960",
+                        "",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CameraCenterX"
+                      },
+                      "parameters": [
+                        "",
+                        "=",
+                        "960",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "CollisionPoint"
+                      },
+                      "parameters": [
+                        "BackButtonSkin",
+                        "TouchX(SavedTouchID)",
+                        "TouchY(SavedTouchID)"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "ButtonsPressSFX",
+                        "",
+                        "70",
+                        "1.2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetCameraCenterX"
+                      },
+                      "parameters": [
+                        "",
+                        "=",
+                        "320",
+                        "",
+                        ""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
         }
       ],
       "layers": [
@@ -54080,6 +54933,12 @@
         }
       ],
       "variables": [
+        {
+          "name": "BiteConfirmed",
+          "persistentUuid": "34252989-5972-4a19-af43-86f8752f7ff6",
+          "type": "boolean",
+          "value": false
+        },
         {
           "name": "BrushSize",
           "persistentUuid": "db6c6bf2-3f2e-4683-97cd-48728aea9afe",
@@ -62696,14 +63555,20 @@
           "name": "Bee",
           "type": "Sprite",
           "updateIfNotVisible": false,
-          "variables": [],
+          "variables": [
+            {
+              "name": "BiteSeconds",
+              "type": "number",
+              "value": -1
+            }
+          ],
           "effects": [],
           "behaviors": [
             {
               "name": "Physics2",
               "type": "Physics2::Physics2Behavior",
               "bodyType": "Dynamic",
-              "bullet": false,
+              "bullet": true,
               "fixedRotation": true,
               "canSleep": false,
               "shape": "Circle",
@@ -72149,8 +73014,19 @@
                           "comment": "if the bee is in collision with the cat, then we add force to the bee from the cat position toward the bee position (basiaclly pushing the bee away from the cat object)"
                         },
                         {
+                          "aiGeneratedEventId": "01MB40XM29YVDSEBRPV5KF171J",
                           "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [
+                            {
+                              "type": {
+                                "value": "BooleanVariable"
+                              },
+                              "parameters": [
+                                "PlayerLose",
+                                "True",
+                                ""
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "Physics2::Collision"
@@ -72171,10 +73047,10 @@
                               "parameters": [
                                 "Bee",
                                 "Physics2",
-                                "AngleBetweenPositions(Cat.CenterX(),Cat.CenterY(),Bee.CenterX(),Bee.CenterY())",
+                                "AngleBetweenPositions(Cat.CenterX(), Cat.CenterY(), Bee.CenterX(), Bee.CenterY())",
                                 "3.2",
-                                "",
-                                ""
+                                "Bee.CenterX()",
+                                "Bee.CenterY()"
                               ]
                             }
                           ]
@@ -75015,6 +75891,60 @@
               "comment": "if the variable PlayerLose is false (used to trigger this event once)\nand the timer variable is greater than 0 (means the timer is not finished yet)\nand a bee has collided with the cat\nor the cat Y position is greater or equal to 409 (means the cat felt down from the level)\nthen we pause the timer of ClockTimer\nthen we set the cat animation to TakingDamage \nand we set the variable to True\nthen we create the Lose object\nand we set the cat animation to Lose\nthen we create and start the Replay transition (using transition extension)"
             },
             {
+              "aiGeneratedEventId": "01MB40XM29YVDSEBRPV5KF171J",
+              "type": "BuiltinCommonInstructions::JsCode",
+              "inlineCode": [
+                "// Ignore contacts that both started and ended inside a single physics step.",
+                "// Each bee needs 80 ms of uninterrupted, unshielded contact.",
+                "const vars = runtimeScene.getVariables();",
+                "const confirmed = vars.get(\"BiteConfirmed\");",
+                "confirmed.setBoolean(false);",
+                "const cat = runtimeScene.getObjects(\"Cat\")[0];",
+                "if (!cat || vars.get(\"PlayerLose\").getAsBoolean() || vars.get(\"Victory\").getAsBoolean()) return;",
+                "const target = cat.getBehavior(\"Physics2\");",
+                "const walls = runtimeScene.getObjects(\"HitBoxSprite\");",
+                "const dt = runtimeScene.getTimeManager().getElapsedTime() / 1000;",
+                "",
+                "// Separating axes for the bee-to-cat segment and the oriented wall box.",
+                "// Test only the pieces of the actual stroke, including their current motion.",
+                "function shielded(source) {",
+                "  const x = source.getMassCenterX(), y = source.getMassCenterY();",
+                "  const dx = (target.getMassCenterX() - x) / 2;",
+                "  const dy = (target.getMassCenterY() - y) / 2;",
+                "  // Box2D can retain a contact until its next step after a bounce.",
+                "  // Bee and cat radii are 7 and 20 px. Allow one pixel of solver slop.",
+                "  if (dx*dx + dy*dy > 14*14) return true;",
+                "  for (const piece of walls) {",
+                "    const mx = x + dx - piece.getCenterXInScene(), my = y + dy - piece.getCenterYInScene();",
+                "    const angle = piece.getAngle() * Math.PI / 180;",
+                "    const c = Math.cos(angle), s = Math.sin(angle);",
+                "    const u = dx*c + dy*s, v = dy*c - dx*s;",
+                "    const w = piece.getWidth()/2, h = piece.getHeight()/2;",
+                "    if (Math.abs(mx*c + my*s) > w + Math.abs(u)) continue;",
+                "    if (Math.abs(my*c - mx*s) > h + Math.abs(v)) continue;",
+                "    if (Math.abs(mx*dy - my*dx) <= w*Math.abs(v) + h*Math.abs(u)) return true;",
+                "  }",
+                "  return false;",
+                "}",
+                "for (const bee of runtimeScene.getObjects(\"Bee\")) {",
+                "  const body = bee.getBehavior(\"Physics2\");",
+                "  const timer = bee.getVariables().get(\"BiteSeconds\");",
+                "  if (!body.currentContacts.includes(target) || shielded(body)) {",
+                "    timer.setNumber(-1);",
+                "    continue;",
+                "  }",
+                "  const elapsed = timer.getAsNumber();",
+                "  const next = elapsed < 0 ? 0 : elapsed + dt;",
+                "  timer.setNumber(next);",
+                "  if (next >= 0.08) confirmed.setBoolean(true);",
+                "}"
+              ],
+              "parameterObjects": "",
+              "useStrict": true,
+              "eventsSheetExpanded": false
+            },
+            {
+              "aiGeneratedEventId": "01MB40XM29YVDSEBRPV5KF171J",
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -75023,7 +75953,7 @@
                   },
                   "parameters": [
                     "PlayerLose",
-                    "=",
+                    "False",
                     ""
                   ]
                 },
@@ -75045,12 +75975,11 @@
                   "subInstructions": [
                     {
                       "type": {
-                        "value": "Physics2::Collision"
+                        "value": "BooleanVariable"
                       },
                       "parameters": [
-                        "Bee",
-                        "Physics2",
-                        "Cat",
+                        "BiteConfirmed",
+                        "True",
                         ""
                       ]
                     },
@@ -111917,7 +112846,7 @@
               "inlineCode": [
                 "const xVar = eventsFunctionContext.getArgument(\"Param_StoredXPoints\");",
                 "const yVar = eventsFunctionContext.getArgument(\"Param_StoredYPoints\");",
-                "const thickness = Number(eventsFunctionContext.getArgument(\"Param_BrushSize\")) * 1.1;",
+                "const thickness = Number(eventsFunctionContext.getArgument(\"Param_BrushSize\")) * 1.4;",
                 "const name = eventsFunctionContext.getArgument(\"Param_HitBoxName\");",
                 "const xs = Object.values(xVar.toJSObject());",
                 "const ys = Object.values(yVar.toJSObject());",
